@@ -9,89 +9,41 @@ export async function AboutSection() {
   const t = await getTranslations("about");
 
   return (
-    <section id="about" className="section-padding">
-      <div className="container-max">
-        <SectionHeader
-          index="01"
-          headline={t("headline")}
-          subtitle={t("subtitle")}
-        />
-
-        {/* ── Two-column asymmetric layout ── */}
-        <div className="grid grid-cols-1 lg:grid-cols-[1fr_2fr] gap-16 lg:gap-24 mb-20">
-          {/* Left: sticky stats panel */}
-          <FadeIn direction="none">
-            <div className="lg:sticky lg:top-32 space-y-6">
-              <p className="section-label">{t("sectionLabel")}</p>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                {t("bio")}
-              </p>
-              <div className="space-y-0 pt-2">
-                {([
-                  { label: t("stat1Label"), value: t("stat1Value") },
-                  { label: t("stat2Label"), value: t("stat2Value") },
-                  { label: t("stat3Label"), value: t("stat3Value") },
-                ] as const).map(({ label, value }) => (
-                  <div
-                    key={label}
-                    className="flex justify-between items-baseline border-b border-white/6 py-3"
-                  >
-                    <span className="section-label">{label}</span>
-                    <span className="font-mono text-xs text-foreground">{value}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </FadeIn>
-
-          {/* Right: timeline */}
-          <div className="space-y-0">
-            {timelineKeys.map((key, index) => (
-              <FadeIn key={key} delay={index * 0.08}>
-                <div className="border-t border-white/6 py-8 group">
-                  <div className="flex items-start gap-6">
-                    <span className="font-mono text-[0.6rem] text-muted-foreground pt-0.5 flex-shrink-0 w-5">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <div className="flex-1">
-                      <h3 className="text-sm font-semibold text-foreground mb-2 group-hover:text-accent transition-colors duration-300">
-                        {t(`timeline.${key}.title`)}
-                      </h3>
-                      <p className="text-sm text-muted-foreground leading-relaxed">
-                        {t(`timeline.${key}.description`)}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
+    <section id="about" className="section-padding border-t border-white/6">
+      <div className="container-max grid gap-x-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)]">
+        <div>
+          <div className="lg:sticky lg:top-28">
+            <SectionHeader headline={t("headline")} subtitle={t("subtitle")} />
           </div>
         </div>
 
-        {/* ── Values row ── */}
-        <FadeIn>
-          <div className="editorial-rule" />
-        </FadeIn>
-
-        <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 mt-0">
-          {valueKeys.map((key, i) => (
-            <MotionStaggerItem
-              key={key}
-              className="border-t border-white/6 lg:border-t-0 lg:border-l first:lg:border-l-0 border-white/6 pt-8 lg:pt-8 lg:pl-8 first:lg:pl-0"
-            >
-              <p className="font-mono text-[0.6rem] tracking-[0.18em] uppercase text-accent mb-3">
-                {String(i + 1).padStart(2, "0")}
-              </p>
-              <h4 className="text-sm font-semibold text-foreground mb-2">
-                {t(`values.${key}.title`)}
-              </h4>
-              <p className="text-xs text-muted-foreground leading-relaxed">
-                {t(`values.${key}.description`)}
-              </p>
-            </MotionStaggerItem>
+        <ol className="border-l border-white/12">
+          {timelineKeys.map((key) => (
+            <li key={key} className="relative pb-9 pl-6 last:pb-0 sm:pl-8">
+              <span aria-hidden className="absolute -left-[5px] top-2 size-[9px] bg-accent" />
+              <FadeIn>
+                <h3 className="text-lg font-semibold leading-snug">
+                  {t(`timeline.${key}.title`)}
+                </h3>
+                <p className="mt-2 text-[0.9375rem] leading-relaxed text-muted-foreground">
+                  {t(`timeline.${key}.description`)}
+                </p>
+              </FadeIn>
+            </li>
           ))}
-        </StaggerContainer>
+        </ol>
       </div>
+
+      <StaggerContainer className="container-max mt-14 grid gap-x-10 gap-y-8 border-t border-white/10 pt-10 sm:grid-cols-2 md:mt-20 lg:grid-cols-4">
+        {valueKeys.map((key) => (
+          <MotionStaggerItem key={key}>
+            <h3 className="font-semibold">{t(`values.${key}.title`)}</h3>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              {t(`values.${key}.description`)}
+            </p>
+          </MotionStaggerItem>
+        ))}
+      </StaggerContainer>
     </section>
   );
 }

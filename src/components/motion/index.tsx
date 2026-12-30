@@ -1,51 +1,11 @@
 "use client";
 
-import {
-  motion,
-  useInView,
-  useMotionValue,
-  useSpring,
-  type Variants,
-} from "framer-motion";
-import { useEffect, useRef } from "react";
+import { motion, MotionConfig, type Variants } from "framer-motion";
 
-/* ─── AnimatedCounter ─── */
+/* ─── MotionProvider — honours the OS "reduce motion" setting ─── */
 
-interface AnimatedCounterProps {
-  value: number;
-  suffix?: string;
-  className?: string;
-}
-
-export function AnimatedCounter({
-  value,
-  suffix = "",
-  className,
-}: AnimatedCounterProps) {
-  const ref = useRef<HTMLSpanElement>(null);
-  const motionValue = useMotionValue(0);
-  const springValue = useSpring(motionValue, { duration: 2000, bounce: 0 });
-  const isInView = useInView(ref, { once: true, margin: "-80px" });
-
-  useEffect(() => {
-    if (isInView) motionValue.set(value);
-  }, [isInView, motionValue, value]);
-
-  useEffect(() => {
-    const unsubscribe = springValue.on("change", (latest) => {
-      if (ref.current) {
-        ref.current.textContent = Math.floor(latest).toString();
-      }
-    });
-    return unsubscribe;
-  }, [springValue]);
-
-  return (
-    <span className={className}>
-      <span ref={ref}>0</span>
-      {suffix}
-    </span>
-  );
+export function MotionProvider({ children }: { children: React.ReactNode }) {
+  return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
 }
 
 /* ─── FadeIn ─── */
@@ -66,7 +26,7 @@ export function FadeIn({
   duration = 0.7,
 }: FadeInProps) {
   const offsets = {
-    up: { y: 28, x: 0 },
+    up: { y: 20, x: 0 },
     down: { y: -28, x: 0 },
     left: { y: 0, x: 28 },
     right: { y: 0, x: -28 },
@@ -131,63 +91,22 @@ export const staggerItem: Variants = {
   },
 };
 
-/* ─── SectionHeader — Editorial style ─── */
+/* ─── SectionHeader ─── */
 
 interface SectionHeaderProps {
-  index?: string;
   headline: string;
   subtitle?: string;
-  className?: string;
-  align?: "left" | "center";
 }
 
-export function SectionHeader({
-  index,
-  headline,
-  subtitle,
-  className,
-  align = "left",
-}: SectionHeaderProps) {
-  const isCenter = align === "center";
-
+export function SectionHeader({ headline, subtitle }: SectionHeaderProps) {
   return (
-    <FadeIn className={className}>
-      <div className={`mb-14 ${isCenter ? "text-center max-w-2xl mx-auto" : ""}`}>
-        {index && (
-          <p className="section-label mb-4">{index} — {headline.split(" ")[0]}</p>
-        )}
-        <div className="editorial-rule mb-8" />
-        <h2
-          className={`text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.05] ${
-            isCenter ? "" : "max-w-2xl"
-          }`}
-        >
-          {headline}
-        </h2>
-        {subtitle && (
-          <p
-            className={`mt-4 text-muted-foreground leading-relaxed ${
-              isCenter ? "text-base" : "text-sm max-w-xl mt-3"
-            }`}
-          >
-            {subtitle}
-          </p>
-        )}
-      </div>
+    <FadeIn className="mb-10 md:mb-14">
+      <h2 className="section-title max-w-3xl">{headline}</h2>
+      {subtitle && (
+        <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+          {subtitle}
+        </p>
+      )}
     </FadeIn>
-  );
-}
-
-/* ─── ScrollLine — animated thin rule ─── */
-
-export function ScrollLine({ className }: { className?: string }) {
-  return (
-    <motion.div
-      initial={{ scaleX: 0, originX: 0 }}
-      whileInView={{ scaleX: 1 }}
-      viewport={{ once: true, margin: "-40px" }}
-      transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-      className={`h-px bg-border ${className ?? ""}`}
-    />
   );
 }

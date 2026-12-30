@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Hung Nguyen — Full Stack Developer",
-    "description": "Full Stack Developer with 6+ years of hands-on experience who has shipped 10 production systems spanning e-commerce, SaaS, enterprise telephony, advertising, edtech, lifestyle, and AI-powered platforms.",
+    "description": "Full Stack Developer with 6+ years of hands-on experience who has shipped 11 production systems spanning logistics, e-commerce, SaaS, enterprise telephony, advertising, edtech, lifestyle, and AI-powered platforms.",
     "keywords": "Full Stack Developer, Laravel, React, Vue, Node.js, AdonisJS, E-commerce, AI Engineering, OpenAI, Vietnam, Hanoi"
   },
   "nav": {
@@ -10,22 +10,41 @@
     "projects": "Projects",
     "experience": "Experience",
     "contact": "Contact",
-    "viewProjects": "View Projects"
+    "viewProjects": "View Projects",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "skip": "Skip to content"
   },
   "hero": {
     "greeting": "Full Stack Developer",
-    "headline": "Crafting High-Performance & Scalable Web Applications",
     "headlineLines": [
-      { "text": "Crafting", "emphasis": false },
-      { "text": "High-Performance &", "emphasis": false },
-      { "text": "Scalable", "emphasis": true },
-      { "text": "Web Applications", "emphasis": false }
+      {
+        "text": "Building web apps",
+        "emphasis": false
+      },
+      {
+        "text": "that stay fast",
+        "emphasis": false
+      },
+      {
+        "text": "as they grow",
+        "emphasis": true
+      }
     ],
-    "subheadline": "Full Stack Developer with 6+ years of hands-on experience — I've shipped 10 production systems across e-commerce, SaaS, enterprise telephony, advertising, edtech, and lifestyle apps.",
+    "subheadline": "Full Stack Developer with 6+ years of hands-on experience — I've shipped 11 production systems across logistics, e-commerce, SaaS, enterprise telephony, advertising, edtech, and lifestyle apps.",
     "metrics": {
-      "experience": { "value": "6+", "label": "Years Experience" },
-      "projects": { "value": "10", "label": "Projects Shipped" },
-      "companies": { "value": "4+", "label": "Companies" }
+      "experience": {
+        "value": "6+",
+        "label": "Years Experience"
+      },
+      "projects": {
+        "value": "11",
+        "label": "Projects Shipped"
+      },
+      "companies": {
+        "value": "4+",
+        "label": "Companies"
+      }
     },
     "cta": {
       "viewProjects": "View Projects",
@@ -33,23 +52,30 @@
     }
   },
   "companies": {
-    "headline": "Trusted by Leading Companies Across Vietnam and Japan",
+    "headline": "Companies I've worked with",
     "subtitle": "Delivering production-grade solutions for industry leaders across both in-house product and outsourcing environments",
     "items": {
-      "coolmate": { "name": "Coolmate", "domain": "Fashion E-commerce" },
-      "cowell": { "name": "CO-WELL Asia", "domain": "Japanese Outsourcing" },
-      "vccorp": { "name": "VCCorp", "domain": "Media Technology" }
+      "coolmate": {
+        "name": "Coolmate",
+        "domain": "Fashion E-commerce"
+      },
+      "cowell": {
+        "name": "CO-WELL Asia",
+        "domain": "Japanese Outsourcing"
+      },
+      "vccorp": {
+        "name": "VCCorp",
+        "domain": "Media Technology"
+      }
     }
   },
   "about": {
     "headline": "From Security Foundations to Product Engineering",
     "subtitle": "Information Security graduate turned Full Stack Developer — shipping real products across diverse domains since 2019.",
-    "sectionLabel": "Background",
-    "bio": "Information Security graduate turned Full Stack Developer — shipping real products across diverse domains since 2019.",
     "stat1Label": "Experience",
     "stat1Value": "6+ yrs",
     "stat2Label": "Projects",
-    "stat2Value": "10 shipped",
+    "stat2Value": "11 shipped",
     "stat3Label": "Companies",
     "stat3Value": "4+ orgs",
     "timeline": {
@@ -71,7 +97,7 @@
       },
       "step5": {
         "title": "Remote / Freelance Developer",
-        "description": "Transitioned to remote freelance work for CIT Group (Vietnam) and JAVIS Co., Ltd. (Japan) — shipping Vanda, Heva, Vương Kim Bảo, and Jindo App."
+        "description": "Transitioned to remote freelance work for CIT Group (Vietnam) and JAVIS Co., Ltd. (Japan) — shipping Vanda, Heva, Vương Kim Bảo, Jindo App, and most recently XPCS."
       }
     },
     "values": {
@@ -85,7 +111,7 @@
       },
       "shipping": {
         "title": "Shipping Real Products",
-        "description": "10 production systems shipped — spanning high-volume e-commerce, edtech, and lifestyle apps to enterprise telephony and AI-powered platforms."
+        "description": "11 production systems shipped — spanning high-volume e-commerce, edtech, and lifestyle apps to enterprise telephony and AI-powered platforms."
       },
       "learning": {
         "title": "Continuous Learning",
@@ -105,20 +131,92 @@
       "apis": "Third-party APIs"
     },
     "skills": {
-      "backend": ["PHP", "Laravel", "CakePHP", "Node.js", "AdonisJS v6"],
-      "frontend": ["VueJS", "ReactJS", "jQuery", "HTML/CSS", "Tailwind CSS", "Bootstrap"],
-      "databases": ["MySQL", "PostgreSQL", "MongoDB"],
-      "devops": ["Git", "GitHub CI/CD", "Docker", "Linux/Ubuntu", "AWS S3", "AWS SES", "Firebase"],
-      "ai": ["OpenAI API", "Claude Code", "GitHub Copilot", "Cursor IDE", "Prompt Engineering"],
-      "apis": ["Stripe", "9Pay", "ACB API", "PortOne", "GiaoHangNhanh", "Vietmap", "FB Marketing", "Google Ads", "Shopee API", "Socket.IO", "Momo"]
+      "backend": [
+        "PHP",
+        "Laravel",
+        "CakePHP",
+        "Node.js",
+        "AdonisJS v6"
+      ],
+      "frontend": [
+        "VueJS",
+        "ReactJS",
+        "TypeScript",
+        "Flutter",
+        "jQuery",
+        "HTML/CSS",
+        "Tailwind CSS",
+        "Bootstrap"
+      ],
+      "databases": [
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB"
+      ],
+      "devops": [
+        "Git",
+        "GitHub CI/CD",
+        "Docker",
+        "Linux/Ubuntu",
+        "AWS S3",
+        "AWS SES",
+        "Firebase"
+      ],
+      "ai": [
+        "OpenAI API",
+        "Claude Code",
+        "GitHub Copilot",
+        "Cursor IDE",
+        "Prompt Engineering"
+      ],
+      "apis": [
+        "Stripe",
+        "9Pay",
+        "ACB API",
+        "PortOne",
+        "GiaoHangNhanh",
+        "Vietmap",
+        "FB Marketing",
+        "Google Ads",
+        "Shopee API",
+        "Socket.IO",
+        "MoMo",
+        "MISA AMIS",
+        "Zalo ZNS"
+      ]
     }
   },
   "projects": {
     "headline": "Featured Projects",
-    "subtitle": "10 shipped production systems built to serve real users and drive real business impact",
-    "viewAll": "View All 10 Projects",
-    "viewDetails": "View Details",
+    "subtitle": "11 shipped production systems built to serve real users and drive real business impact",
+    "viewAll": "View All 11 Projects",
     "items": {
+      "xpcs": {
+        "name": "XPCS",
+        "period": "Aug 2026 – Present",
+        "role": "Full Stack Developer",
+        "description": "A digital platform for multimodal container transport in Vietnam. Cargo owners, forwarders, carriers and drivers share one system to request quotes, follow each shipment milestone by milestone, and settle accounts. Live on the App Store and Google Play.",
+        "highlights": [
+          "Connected billing to MISA AMIS accounting: voucher sync, callback handling and output VAT invoices",
+          "Built the affiliate commission flow, from commission slips and tax withholding to payout requests",
+          "Developed the shared CMS mailbox and real-time order chat over Socket.IO",
+          "Added per-member company permissions across the Laravel API and the Flutter app",
+          "Set up the operations web app that shows running vehicles on a live map",
+          "Hardened the app API against OTP guessing and removed N+1 queries on order and debt screens"
+        ],
+        "tech": [
+          "Laravel",
+          "MySQL",
+          "Socket.IO",
+          "Flutter",
+          "React",
+          "TypeScript",
+          "MapLibre GL",
+          "Firebase",
+          "MISA AMIS",
+          "Docker"
+        ]
+      },
       "vanecom": {
         "name": "Vanda (Vanecom)",
         "context": "Remote / Freelance",
@@ -130,7 +228,15 @@
           "Real-time delivery tracking via GiaoHangNhanh",
           "Firebase push notifications and live chat"
         ],
-        "tech": ["Laravel", "jQuery", "OpenAI API", "Firebase", "9Pay", "ACB API", "GiaoHangNhanh"]
+        "tech": [
+          "Laravel",
+          "jQuery",
+          "OpenAI API",
+          "Firebase",
+          "9Pay",
+          "ACB API",
+          "GiaoHangNhanh"
+        ]
       },
       "heva": {
         "name": "Heva",
@@ -143,7 +249,15 @@
           "Real-time chat via Socket.IO",
           "Multiple payment gateways: MoMo, ZaloPay, VNPay"
         ],
-        "tech": ["Laravel", "AdonisJS v6", "Socket.IO", "Firebase", "MoMo", "ZaloPay", "VNPay"]
+        "tech": [
+          "Laravel",
+          "AdonisJS v6",
+          "Socket.IO",
+          "Firebase",
+          "MoMo",
+          "ZaloPay",
+          "VNPay"
+        ]
       },
       "vuongkimbao": {
         "name": "Vương Kim Bảo",
@@ -157,7 +271,10 @@
           "Product recommendations by Five-Element (Ngũ Hành) profile",
           "Laravel backend powering the mobile app"
         ],
-        "tech": ["Laravel", "MySQL"]
+        "tech": [
+          "Laravel",
+          "MySQL"
+        ]
       },
       "coolmate": {
         "name": "Coolmate.me",
@@ -169,7 +286,14 @@
           "Cross-channel product sync with Shopee",
           "Multi-method payments via PortOne"
         ],
-        "tech": ["Laravel", "ReactJS", "VueJS", "HTML/CSS/JS", "PortOne", "Shopee API"]
+        "tech": [
+          "Laravel",
+          "ReactJS",
+          "VueJS",
+          "HTML/CSS/JS",
+          "PortOne",
+          "Shopee API"
+        ]
       },
       "jindo": {
         "name": "Jindo App",
@@ -182,7 +306,12 @@
           "Firebase — authentication, notifications & analytics",
           "In-app subscriptions and purchases via 9Pay"
         ],
-        "tech": ["Laravel", "jQuery", "Firebase", "9Pay"]
+        "tech": [
+          "Laravel",
+          "jQuery",
+          "Firebase",
+          "9Pay"
+        ]
       },
       "adstart": {
         "name": "Ad-Start",
@@ -194,7 +323,14 @@
           "Automated campaign creation and reporting",
           "Audience targeting and budget management"
         ],
-        "tech": ["Laravel", "VueJS", "MySQL", "AWS S3", "Facebook Marketing API", "Google Ads API"]
+        "tech": [
+          "Laravel",
+          "VueJS",
+          "MySQL",
+          "AWS S3",
+          "Facebook Marketing API",
+          "Google Ads API"
+        ]
       },
       "onsight": {
         "name": "Onsight-php",
@@ -206,7 +342,11 @@
           "Real-time event updates and push notifications",
           "PostgreSQL-backed data architecture"
         ],
-        "tech": ["Laravel", "ReactJS", "PostgreSQL"]
+        "tech": [
+          "Laravel",
+          "ReactJS",
+          "PostgreSQL"
+        ]
       },
       "tobilaphone": {
         "name": "TobilaPhone Biz",
@@ -218,7 +358,12 @@
           "Real-time call traffic monitoring",
           "Centralized call-rule configuration"
         ],
-        "tech": ["CakePHP", "Laravel", "HTML/CSS/JS", "MySQL"]
+        "tech": [
+          "CakePHP",
+          "Laravel",
+          "HTML/CSS/JS",
+          "MySQL"
+        ]
       },
       "bizfly": {
         "name": "Bizfly Email",
@@ -230,7 +375,11 @@
           "Dynamic content personalization",
           "MongoDB optimized for high-volume email logs"
         ],
-        "tech": ["Laravel", "jQuery", "MongoDB"]
+        "tech": [
+          "Laravel",
+          "jQuery",
+          "MongoDB"
+        ]
       },
       "remoteoffer": {
         "name": "Remote-Offer",
@@ -242,13 +391,40 @@
           "Stripe integration for paid postings and subscriptions",
           "Streamlined job search and application workflows"
         ],
-        "tech": ["Laravel", "jQuery", "MySQL", "Stripe"]
+        "tech": [
+          "Laravel",
+          "jQuery",
+          "MySQL",
+          "Stripe"
+        ]
       }
-    }
+    },
+    "spotlight": {
+      "label": "Featured project",
+      "contributions": "What I worked on",
+      "surfaces": "Used by",
+      "core": "Shared core",
+      "integrations": "Connected to",
+      "surfaceItems": [
+        "Customer, carrier and driver app",
+        "Operations CMS",
+        "Live vehicle map",
+        "Affiliate portal"
+      ],
+      "coreItem": "Laravel API and Socket.IO",
+      "integrationItems": [
+        "MISA AMIS",
+        "Firebase",
+        "Zalo ZNS"
+      ],
+      "appStore": "App Store",
+      "googlePlay": "Google Play"
+    },
+    "visit": "Visit {name}"
   },
   "projectsPage": {
     "title": "All Projects",
-    "description": "10 shipped production systems spanning e-commerce, SaaS, advertising, enterprise telephony, language learning, feng shui, and AI-powered platforms."
+    "description": "11 shipped production systems spanning logistics, e-commerce, SaaS, advertising, enterprise telephony, language learning, feng shui, and AI-powered platforms."
   },
   "experience": {
     "headline": "Work Experience",
@@ -263,6 +439,7 @@
         "role": "Full Stack Developer — Remote / Freelancer",
         "period": "Nov 2024 — Present",
         "responsibilities": [
+          "Building XPCS — a container transport platform used by cargo owners, carriers and drivers, across the Laravel backend, the Flutter app and React web tools",
           "Built Vanda — an AI-powered Vietnamese e-commerce platform integrating the OpenAI API for product recommendations and automated customer support",
           "Developed Heva — an on-demand home services app for hair, beauty, and mother-and-baby care, with Socket.IO real-time chat and multi-gateway payments, live on the App Store",
           "Built the backend for Vương Kim Bảo powering the mobile app — comprehensive feng shui lookup, birth-date destiny interpretation, and element-based product recommendations, live on the App Store",
@@ -271,13 +448,24 @@
           "Adopted Claude Code, Cursor IDE, and GitHub Copilot to accelerate development across every active project"
         ],
         "achievements": [
+          "Connected XPCS billing to MISA AMIS accounting and delivered its affiliate commission flow",
           "Shipped Vanda with OpenAI-driven recommendations, Firebase live chat, and GiaoHangNhanh delivery tracking",
           "Delivered Heva with high-performance AdonisJS APIs and real-time customer–professional communication",
           "Shipped Vương Kim Bảo with Laravel APIs powering destiny lookup and feng shui product matching",
           "Delivered Jindo App with progress tracking, push notifications, and in-app purchase flows via 9Pay",
           "Significantly improved API response times and system stability for JAVIS Co., Ltd."
         ],
-        "technologies": ["Laravel", "AdonisJS v6", "OpenAI API", "Socket.IO", "Firebase", "MySQL", "Docker"],
+        "technologies": [
+          "Laravel",
+          "AdonisJS v6",
+          "Flutter",
+          "React",
+          "OpenAI API",
+          "Socket.IO",
+          "Firebase",
+          "MySQL",
+          "Docker"
+        ],
         "impact": "Delivered AI-powered, edtech, lifestyle, and real-time mobile products for CIT Group, while maintaining enterprise Laravel systems for JAVIS Co., Ltd."
       },
       "coolmate": {
@@ -296,7 +484,14 @@
           "Integrated PortOne for secure, multi-method payment processing",
           "Delivered a stable user experience on a high-volume transaction platform"
         ],
-        "technologies": ["Laravel", "ReactJS", "VueJS", "MySQL", "Shopee API", "PortOne"],
+        "technologies": [
+          "Laravel",
+          "ReactJS",
+          "VueJS",
+          "MySQL",
+          "Shopee API",
+          "PortOne"
+        ],
         "impact": "Contributed to Vietnam's leading men's fashion e-commerce platform, which handles high-volume daily transactions."
       },
       "cowell": {
@@ -314,7 +509,15 @@
           "Delivered an enterprise telephony solution with real-time call traffic monitoring",
           "Delivered Onsight-php with an interactive ReactJS calendar and real-time event updates"
         ],
-        "technologies": ["Laravel", "CakePHP", "VueJS", "ReactJS", "PostgreSQL", "MySQL", "AWS S3"],
+        "technologies": [
+          "Laravel",
+          "CakePHP",
+          "VueJS",
+          "ReactJS",
+          "PostgreSQL",
+          "MySQL",
+          "AWS S3"
+        ],
         "impact": "Delivered reliable SaaS and enterprise solutions for Japanese-market clients across multiple domains."
       },
       "vccorp": {
@@ -330,7 +533,11 @@
           "Built core features for enterprise bulk email delivery serving high-volume campaigns",
           "Optimized MongoDB data models for email logs and campaign activity tracking at scale"
         ],
-        "technologies": ["Laravel", "jQuery", "MongoDB"],
+        "technologies": [
+          "Laravel",
+          "jQuery",
+          "MongoDB"
+        ],
         "impact": "Built core features for enterprise bulk email delivery at one of Vietnam's largest media technology companies."
       }
     }
@@ -369,16 +576,6 @@
       "step5": "Ship to Production"
     }
   },
-  "statistics": {
-    "headline": "By the Numbers",
-    "subtitle": "Measurable impact across years of building real products",
-    "items": {
-      "experience": { "value": 6, "suffix": "+", "label": "Years Experience" },
-      "products": { "value": 10, "suffix": "", "label": "Projects Shipped" },
-      "companies": { "value": 4, "suffix": "+", "label": "Companies" },
-      "technologies": { "value": 20, "suffix": "+", "label": "Technologies" }
-    }
-  },
   "contact": {
     "headline": "Let's Build Something Great Together",
     "subtitle": "Open to full-time opportunities, freelance projects, and technical collaborations.",
@@ -386,9 +583,10 @@
     "phone": "Phone",
     "github": "GitHub",
     "location": "Location",
-    "cta": "Get In Touch",
+    "cta": "Send an email",
     "ctaDescription": "Ready to talk about your next project? I'd love to hear from you.",
-    "downloadResume": "Download CV"
+    "downloadResume": "Download CV",
+    "locationValue": "Hanoi, Vietnam"
   },
   "footer": {
     "rights": "All rights reserved.",
@@ -409,5 +607,8 @@
     "download": "Download",
     "open": "Open",
     "close": "Close"
+  },
+  "notFound": {
+    "message": "This page doesn't exist or has moved."
   }
 }

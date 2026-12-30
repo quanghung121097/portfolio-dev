@@ -6,7 +6,6 @@ import { TechStackSection } from "@/components/sections/tech-stack";
 import { ProjectsSection } from "@/components/sections/projects";
 import { ExperienceSection } from "@/components/sections/experience";
 import { AIEngineeringSection } from "@/components/sections/ai-engineering";
-import { StatisticsSection } from "@/components/sections/statistics";
 import { ContactSection } from "@/components/sections/contact";
 
 export default async function HomePage({
@@ -21,12 +20,11 @@ export default async function HomePage({
     <>
       <HeroSection />
       <CompaniesSection />
+      <ProjectsSection />
+      <ExperienceSection />
       <AboutSection />
       <TechStackSection />
-      <ProjectsSection featured />
-      <ExperienceSection />
       <AIEngineeringSection />
-      <StatisticsSection />
       <ContactSection />
     </>
   );

@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useId, useState } from "react";
+import { useCallback, useEffect, useId, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { useLocale, useTranslations } from "next-intl";
 import { AnimatePresence, motion } from "framer-motion";
 import { Download, FileText, X } from "lucide-react";
@@ -17,7 +18,6 @@ type ResumeDownloadButtonProps = {
 type ResumeOption = {
   key: "en" | "vi";
   title: string;
-  subtitle: string;
   path: string;
   previewPath: string;
   fileName: string;
@@ -33,12 +33,16 @@ export function ResumeDownloadButton({
   const titleId = useId();
   const [open, setOpen] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
+  const [mounted, setMounted] = useState(false);
+  const triggerRef = useRef<HTMLButtonElement>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => setMounted(true), []);
 
   const options: ResumeOption[] = [
     {
       key: "en",
       title: t("english"),
-      subtitle: "English",
       path: siteConfig.resumes.en.path,
       previewPath: siteConfig.resumes.en.previewPath,
       fileName: siteConfig.resumes.en.fileName,
@@ -46,7 +50,6 @@ export function ResumeDownloadButton({
     {
       key: "vi",
       title: t("vietnamese"),
-      subtitle: "Tiếng Việt",
       path: siteConfig.resumes.vi.path,
       previewPath: siteConfig.resumes.vi.previewPath,
       fileName: siteConfig.resumes.vi.fileName,
@@ -71,7 +74,22 @@ export function ResumeDownloadButton({
 
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") close();
+      if (event.key !== "Tab") return;
+
+      // Keep keyboard focus inside the dialog
+      const buttons = dialogRef.current?.querySelectorAll("button");
+      if (!buttons?.length) return;
+      const first = buttons[0];
+      const last = buttons[buttons.length - 1];
+      const edge = event.shiftKey ? first : last;
+      if (document.activeElement === edge) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+      }
     };
+
+    const trigger = triggerRef.current;
+    dialogRef.current?.querySelector("button")?.focus();
 
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
@@ -80,6 +98,7 @@ export function ResumeDownloadButton({
     return () => {
       document.body.style.overflow = previousOverflow;
       window.removeEventListener("keydown", onKeyDown);
+      trigger?.focus({ preventScroll: true });
     };
   }, [close, open]);
 
@@ -104,16 +123,19 @@ export function ResumeDownloadButton({
   return (
     <>
       <button
+        ref={triggerRef}
         type="button"
         onClick={() => setOpen(true)}
         className={className}
         aria-haspopup="dialog"
         aria-expanded={open}
       >
-        {showIcon ? <Download className="size-3" /> : null}
+        {showIcon ? <Download className="size-4" aria-hidden /> : null}
         {label}
       </button>
 
+      {/* Portalled: a transformed ancestor would trap position: fixed */}
+      {mounted && createPortal(
       <AnimatePresence>
         {open ? (
           <motion.div
@@ -127,11 +149,13 @@ export function ResumeDownloadButton({
             <button
               type="button"
               className="absolute inset-0 bg-black/70 backdrop-blur-sm"
-              aria-label={t("close")}
+              tabIndex={-1}
+              aria-hidden
               onClick={close}
             />
 
             <motion.div
+              ref={dialogRef}
               role="dialog"
               aria-modal="true"
               aria-labelledby={titleId}
@@ -139,23 +163,20 @@ export function ResumeDownloadButton({
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 12, scale: 0.98 }}
               transition={spring}
-              className="relative z-10 w-full max-w-md border border-white/10 bg-[#121214] p-6 shadow-2xl shadow-black/50 sm:p-8"
+              className="relative z-10 max-h-full w-full max-w-md overflow-y-auto border border-white/10 bg-card p-5 shadow-2xl shadow-black/50 sm:p-8"
             >
               <button
                 type="button"
                 onClick={close}
-                className="absolute right-4 top-4 text-muted-foreground transition-colors hover:text-foreground"
+                className="absolute right-2 top-2 flex size-11 items-center justify-center text-muted-foreground transition-colors hover:text-foreground"
                 aria-label={t("close")}
               >
                 <X className="size-4" />
               </button>
 
-              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#ff4500]">
-                CV
-              </p>
               <h2
                 id={titleId}
-                className="mt-2 text-xl font-medium tracking-tight text-foreground"
+                className="pr-10 text-xl font-semibold tracking-tight text-foreground"
               >
                 {t("title")}
               </h2>
@@ -167,33 +188,32 @@ export function ResumeDownloadButton({
                     key={option.key}
                     type="button"
                     onClick={() => handleSelect(option)}
-                    className="group flex items-center gap-4 border border-white/10 bg-white/[0.02] px-4 py-4 text-left transition-all duration-300 hover:border-[#ff4500]/40 hover:bg-[#ff4500]/5"
+                    className="group flex items-center gap-4 border border-white/10 bg-white/[0.02] px-4 py-4 text-left transition-all duration-300 hover:border-accent/40 hover:bg-accent/5"
                   >
-                    <span className="flex size-10 shrink-0 items-center justify-center border border-white/10 bg-white/[0.03] transition-colors group-hover:border-[#ff4500]/30 group-hover:text-[#ff4500]">
+                    <span className="flex size-10 shrink-0 items-center justify-center border border-white/10 bg-white/[0.03] transition-colors group-hover:border-accent/30 group-hover:text-accent">
                       <FileText className="size-4" />
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block text-sm font-medium text-foreground">
+                      <span className="block font-medium text-foreground">
                         {option.title}
                       </span>
-                      <span className="mt-0.5 block font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
-                        {option.subtitle}
-                      </span>
                     </span>
-                    <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-muted-foreground transition-colors group-hover:text-[#ff4500]">
+                    <span className="text-sm text-muted-foreground transition-colors group-hover:text-accent-text">
                       {t("download")}
                     </span>
                   </button>
                 ))}
               </div>
 
-              <p className="mt-5 font-mono text-[10px] uppercase tracking-[0.12em] text-muted-foreground/80">
+              <p className="section-label mt-5">
                 {isMobile ? t("hintMobile") : t("hint")}
               </p>
             </motion.div>
           </motion.div>
         ) : null}
-      </AnimatePresence>
+      </AnimatePresence>,
+      document.body
+      )}
     </>
   );
 }

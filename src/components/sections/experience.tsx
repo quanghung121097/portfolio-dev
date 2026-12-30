@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { motion, AnimatePresence } from "framer-motion";
+import { Plus } from "lucide-react";
 import { FadeIn, SectionHeader } from "@/components/motion";
 
 const experienceKeys = ["freelance", "coolmate", "cowell", "vccorp"] as const;
@@ -16,12 +17,11 @@ export function ExperienceSection() {
     <section id="experience" className="section-padding border-t border-white/6">
       <div className="container-max">
         <SectionHeader
-          index="04"
           headline={t("headline")}
           subtitle={t("subtitle")}
         />
 
-        <div className="space-y-0">
+        <div className="border-b border-white/10">
           {experienceKeys.map((key, index) => {
             const isActive = activeIndex === index;
             const technologies = t.raw(`items.${key}.technologies`) as string[];
@@ -30,81 +30,77 @@ export function ExperienceSection() {
 
             return (
               <FadeIn key={key} delay={index * 0.07}>
-                <div className="border-t border-white/6 last:border-b">
+                <div className="border-t border-white/10">
                   {/* ── Header row (clickable) ── */}
+                  <h3>
                   <button
+                    type="button"
+                    aria-controls={`experience-${key}`}
                     onClick={() => setActiveIndex(isActive ? null : index)}
-                    className="w-full text-left py-7 group"
+                    className="w-full text-left py-6 md:py-7 group"
                     aria-expanded={isActive}
                   >
-                    <div className="flex items-start justify-between gap-6">
-                      <div className="flex items-start gap-5">
-                        {/* Index */}
-                        <span className="font-mono text-[0.6rem] text-muted-foreground pt-0.5 flex-shrink-0 w-5">
-                          {String(index + 1).padStart(2, "0")}
-                        </span>
-
+                    <span className="flex items-start justify-between gap-5">
+                      <span className="block min-w-0">
                         {/* Company + Role */}
-                        <div>
-                          <p className="text-lg md:text-xl font-semibold text-foreground group-hover:text-accent transition-colors duration-300">
-                            {t(`items.${key}.company`)}
-                          </p>
-                          <p className="text-sm text-muted-foreground mt-0.5">
-                            {t(`items.${key}.role`)}
-                          </p>
-                        </div>
-                      </div>
-
-                      {/* Period + toggle */}
-                      <div className="flex items-center gap-4 flex-shrink-0 pt-0.5">
-                        <span className="font-mono text-[0.6rem] text-muted-foreground hidden sm:block">
+                        <span className="block text-lg md:text-xl font-semibold leading-snug group-hover:text-accent-text transition-colors duration-200">
+                          {t(`items.${key}.company`)}
+                        </span>
+                        <span className="mt-1 block text-[0.9375rem] font-normal text-muted-foreground">
+                          {t(`items.${key}.role`)}
+                        </span>
+                        <span className="section-label mt-1 block font-normal sm:hidden">
                           {t(`items.${key}.period`)}
                         </span>
-                        <motion.div
+                      </span>
+
+                      {/* Period + toggle */}
+                      <span className="flex items-center gap-4 flex-shrink-0 pt-0.5">
+                        <span className="section-label font-normal hidden sm:block">
+                          {t(`items.${key}.period`)}
+                        </span>
+                        <motion.span
                           animate={{ rotate: isActive ? 45 : 0 }}
                           transition={{ duration: 0.25, ease }}
-                          className="text-muted-foreground group-hover:text-foreground transition-colors w-4 h-4 flex items-center justify-center"
+                          className="text-muted-foreground group-hover:text-foreground transition-colors size-6 flex items-center justify-center"
                         >
-                          <span className="text-lg leading-none select-none">+</span>
-                        </motion.div>
-                      </div>
-                    </div>
-
-                    {/* Mobile period */}
-                    <p className="font-mono text-[0.6rem] text-muted-foreground mt-2 pl-10 sm:hidden">
-                      {t(`items.${key}.period`)}
-                    </p>
+                          <Plus className="size-5" aria-hidden />
+                        </motion.span>
+                      </span>
+                    </span>
                   </button>
+                  </h3>
 
                   {/* ── Expanded detail ── */}
                   <AnimatePresence initial={false}>
                     {isActive && (
                       <motion.div
+                        id={`experience-${key}`}
                         initial={{ height: 0, opacity: 0 }}
                         animate={{ height: "auto", opacity: 1 }}
                         exit={{ height: 0, opacity: 0 }}
                         transition={{ duration: 0.4, ease }}
                         className="overflow-hidden"
                       >
-                        <div className="pb-8 pl-10 space-y-6">
+                        <div className="pb-9 space-y-7">
                           {/* Impact statement */}
-                          <p className="text-sm text-zinc-400 leading-relaxed border-l-2 border-accent pl-4 italic">
+                          <p className="max-w-3xl leading-relaxed text-foreground/85">
                             {t(`items.${key}.impact`)}
                           </p>
 
-                          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-7">
                             {/* Responsibilities */}
                             <div>
-                              <p className="section-label mb-3">
+                              <p className="mb-3 text-sm font-semibold">
                                 {t("labels.responsibilities")}
                               </p>
-                              <ul className="space-y-2">
+                              <ul className="space-y-3">
                                 {responsibilities.map((item) => (
                                   <li
                                     key={item}
-                                    className="flex items-start gap-2.5 text-xs text-muted-foreground leading-relaxed"
+                                    className="flex items-start gap-3 text-[0.9375rem] text-muted-foreground leading-relaxed"
                                   >
-                                    <span className="mt-1.5 h-1 w-1 rounded-full bg-white/30 flex-shrink-0" />
+                                    <span className="mt-[0.6em] size-1.5 bg-white/30 flex-shrink-0" />
                                     {item}
                                   </li>
                                 ))}
@@ -113,16 +109,16 @@ export function ExperienceSection() {
 
                             {/* Achievements */}
                             <div>
-                              <p className="section-label mb-3">
+                              <p className="mb-3 text-sm font-semibold">
                                 {t("labels.achievements")}
                               </p>
-                              <ul className="space-y-2">
+                              <ul className="space-y-3">
                                 {achievements.map((item) => (
                                   <li
                                     key={item}
-                                    className="flex items-start gap-2.5 text-xs text-muted-foreground leading-relaxed"
+                                    className="flex items-start gap-3 text-[0.9375rem] text-muted-foreground leading-relaxed"
                                   >
-                                    <span className="mt-1.5 h-1 w-1 rounded-full bg-accent/60 flex-shrink-0" />
+                                    <span className="mt-[0.6em] size-1.5 bg-accent flex-shrink-0" />
                                     {item}
                                   </li>
                                 ))}
@@ -131,11 +127,11 @@ export function ExperienceSection() {
                           </div>
 
                           {/* Technologies */}
-                          <div className="flex flex-wrap gap-1.5 pt-1">
+                          <div className="flex flex-wrap gap-2">
                             {technologies.map((tech) => (
                               <span
                                 key={tech}
-                                className="inline-flex items-center border border-white/8 px-2.5 py-1 text-[0.6rem] tracking-wide text-muted-foreground"
+                                className="tag"
                               >
                                 {tech}
                               </span>

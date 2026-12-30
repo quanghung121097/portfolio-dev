@@ -24,16 +24,23 @@
   --color-border:             rgba(244, 244, 245, 0.10);
   --color-accent:             #FF4500;
   --color-accent-foreground:  #F4F4F5;
+  --color-accent-text:        #FF7A4D;   /* Accent for small text — passes AA on cards */
 
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-be-vietnam);
+  --font-mono: var(--font-jetbrains);
 }
 
 /* ─── Reset ──────────────────────────────────────── */
 
-* { border-color: var(--color-border); }
+/* In the base layer so border colour utilities can override it */
+@layer base {
+  * { border-color: var(--color-border); }
+}
 
 html { scroll-behavior: smooth; }
+
+/* Keep anchored sections clear of the fixed header */
+section[id] { scroll-margin-top: 4rem; }
 
 body {
   background-color: var(--color-background);
@@ -54,32 +61,63 @@ body {
 
 /* ─── Typography ─────────────────────────────────── */
 
-/* Hero headline — refined scale, not oversized */
+/* Line height leaves room for stacked Vietnamese diacritics */
 .hero-display {
-  font-size: clamp(2rem, 4.2vw, 3.5rem);
-  font-weight: 600;
-  line-height: 1.12;
-  letter-spacing: -0.025em;
+  font-size: clamp(1.75rem, 1.1rem + 2.6vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.03em;
   color: var(--color-foreground);
+  text-wrap: balance;
 }
 
-/* Legacy alias */
-.editorial-display {
-  font-size: clamp(2rem, 4.2vw, 3.5rem);
-  font-weight: 600;
-  line-height: 1.12;
+.section-title {
+  font-size: clamp(1.75rem, 1.35rem + 1.7vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.22;
   letter-spacing: -0.025em;
-  color: var(--color-foreground);
+  text-wrap: balance;
 }
 
-/* Monospace metadata labels — neutral, not accent */
+/* Small metadata labels */
 .section-label {
-  font-family: var(--font-mono);
-  font-size: 0.6rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  line-height: 1.5;
   color: var(--color-muted-foreground);
 }
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  padding: 0.25rem 0.625rem;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--color-muted-foreground);
+}
+
+/* ─── Buttons ────────────────────────────────────── */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.875rem;
+  padding: 0.625rem 1.25rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.btn:active { transform: translateY(1px); }
+/* Dark text on orange: white would fail contrast */
+.btn-primary { background: var(--color-accent); color: #17171B; }
+.btn-primary:hover { background: #FF6A33; }
+.btn-secondary { border-color: rgba(244, 244, 245, 0.22); color: var(--color-foreground); }
+.btn-secondary:hover { border-color: rgba(244, 244, 245, 0.45); background: rgba(255, 255, 255, 0.04); }
+
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
 
 /* Gradient: text-main → muted → accent (10 % accent rule) */
 .gradient-text {
@@ -91,7 +129,7 @@ body {
 
 /* ─── Layout ─────────────────────────────────────── */
 
-.section-padding { @apply px-4 sm:px-6 lg:px-8 py-24 md:py-32; }
+.section-padding { @apply px-5 sm:px-6 lg:px-8 py-16 md:py-24; }
 .container-max   { @apply mx-auto max-w-6xl; }
 
 /* ─── Editorial Rules ────────────────────────────── */
@@ -153,32 +191,22 @@ body {
 }
 .animated-underline:hover::after { width: 100%; }
 
-/* ─── Marquee ─────────────────────────────────────── */
-
-@keyframes marquee {
-  from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
-}
-.animate-marquee { animation: marquee 30s linear infinite; }
-
-/* ─── Gradient shift (subtle background orbs) ────── */
-
-@keyframes gradient-shift {
-  0%, 100% { background-position: 0% 50%; }
-  50%       { background-position: 100% 50%; }
-}
-.animate-gradient {
-  background-size: 200% 200%;
-  animation: gradient-shift 12s ease infinite;
-}
-
 /* ─── Project list rows ──────────────────────────── */
 
 .project-row {
   border-top: 1px solid var(--color-border);
   transition: border-color 0.3s ease;
 }
-.project-row:hover {
-  /* 10 % rule: thin line hint, not a filled area */
-  border-color: rgba(255, 69, 0, 0.28);
+.project-row:hover { border-color: rgba(255, 69, 0, 0.5); }
+
+/* ─── Hero entrance — CSS only, so it never waits for JS ─── */
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(16px); }
+}
+.rise { animation: rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .rise { animation: none; }
 }

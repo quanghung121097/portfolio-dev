@@ -7,33 +7,23 @@ export async function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-white/6">
-      <div className="container-max px-4 sm:px-6 lg:px-8 py-10">
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-          {/* Left */}
-          <div className="flex items-center gap-6">
-            <span className="font-mono text-[0.6rem] tracking-[0.2em] uppercase text-foreground">
-              {siteConfig.name}
-            </span>
-            <span className="section-label">
-              © {year} — {t("rights")}
-            </span>
-          </div>
-
-          {/* Right */}
-          <div className="flex items-center gap-6">
-            <p className="section-label hidden sm:block">{t("builtWith")}</p>
-            <a
-              href={siteConfig.contact.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-muted-foreground hover:text-foreground transition-colors duration-300"
-              aria-label="GitHub"
-            >
-              <Github className="size-3.5" />
-            </a>
-          </div>
+    <footer className="border-t border-white/6 px-5 py-8 sm:px-6 lg:px-8">
+      <div className="container-max flex items-center justify-between gap-6">
+        <div>
+          <p className="text-sm font-semibold">{siteConfig.name}</p>
+          <p className="section-label mt-1">
+            © {year}. {t("rights")} <span className="block sm:inline">{t("builtWith")}</span>
+          </p>
         </div>
+        <a
+          href={siteConfig.contact.github}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex size-11 shrink-0 items-center justify-center text-muted-foreground transition-colors hover:text-foreground"
+          aria-label="GitHub"
+        >
+          <Github className="size-5" />
+        </a>
       </div>
     </footer>
   );

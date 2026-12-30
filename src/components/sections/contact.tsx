@@ -1,34 +1,16 @@
 import { getTranslations } from "next-intl/server";
-import { Mail, Phone, Github, MapPin, ArrowUpRight } from "lucide-react";
+import { Mail, Phone, Github, MapPin } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { ResumeDownloadButton } from "@/components/resume/ResumeDownloadButton";
-import { FadeIn, ScrollLine } from "@/components/motion";
+import { FadeIn } from "@/components/motion";
+
+const { contact } = siteConfig;
 
 const contactItems = [
-  {
-    key: "email" as const,
-    icon: Mail,
-    href: `mailto:${siteConfig.contact.email}`,
-    value: siteConfig.contact.email,
-  },
-  {
-    key: "phone" as const,
-    icon: Phone,
-    href: `tel:${siteConfig.contact.phone.replace(/\s/g, "")}`,
-    value: siteConfig.contact.phoneDisplay,
-  },
-  {
-    key: "github" as const,
-    icon: Github,
-    href: siteConfig.contact.github,
-    value: "GitHub",
-  },
-  {
-    key: "location" as const,
-    icon: MapPin,
-    href: undefined,
-    value: siteConfig.contact.location,
-  },
+  { key: "email", icon: Mail, href: `mailto:${contact.email}`, value: contact.email },
+  { key: "phone", icon: Phone, href: `tel:${contact.phone.replace(/\s/g, "")}`, value: contact.phoneDisplay },
+  { key: "github", icon: Github, href: contact.github, value: contact.github.replace("https://", "") },
+  { key: "location", icon: MapPin, href: undefined, value: undefined },
 ] as const;
 
 export async function ContactSection() {
@@ -36,82 +18,44 @@ export async function ContactSection() {
 
   return (
     <section id="contact" className="section-padding border-t border-white/6">
-      <div className="container-max">
-        <FadeIn>
-          <p className="section-label mb-6">06 — {t("headline").split(" ")[0]}</p>
-          <ScrollLine />
-        </FadeIn>
-
-        {/* ── Editorial large CTA ── */}
-        <FadeIn delay={0.1}>
-          <div className="py-14 md:py-20">
-            <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.05]">
-              {t("headline")}
-            </h2>
-            <p className="text-sm text-muted-foreground mt-5 max-w-md leading-relaxed">
-              {t("subtitle")}
-            </p>
+      <FadeIn className="container-max grid gap-12 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:items-end lg:gap-16">
+        <div>
+          <h2 className="hero-display">{t("headline")}</h2>
+          <p className="mt-5 max-w-md leading-relaxed text-muted-foreground">{t("subtitle")}</p>
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href={`mailto:${contact.email}`} className="btn btn-primary">
+              <Mail className="size-4" aria-hidden />
+              {t("cta")}
+            </a>
+            <ResumeDownloadButton label={t("downloadResume")} className="btn btn-secondary" />
           </div>
-        </FadeIn>
-
-        <FadeIn delay={0.15}>
-          <div className="editorial-rule mb-10" />
-        </FadeIn>
-
-        {/* ── Contact info ── */}
-        <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-10">
-          {/* Contact links */}
-          <FadeIn delay={0.2}>
-            <div className="space-y-0">
-              {contactItems.map(({ key, icon: Icon, href, value }) => (
-                <div key={key} className="border-b border-white/5 last:border-b-0 py-3">
-                  {href ? (
-                    <a
-                      href={href}
-                      target={key === "github" ? "_blank" : undefined}
-                      rel={key === "github" ? "noopener noreferrer" : undefined}
-                      className="flex items-center gap-3 group"
-                    >
-                      <Icon className="size-3 text-muted-foreground group-hover:text-foreground transition-colors flex-shrink-0" />
-                      <div className="flex items-baseline gap-3">
-                        <span className="section-label w-14">{t(key)}</span>
-                        <span className="text-xs text-muted-foreground group-hover:text-foreground animated-underline transition-colors">
-                          {value}
-                        </span>
-                      </div>
-                    </a>
-                  ) : (
-                    <div className="flex items-center gap-3">
-                      <Icon className="size-3 text-muted-foreground flex-shrink-0" />
-                      <div className="flex items-baseline gap-3">
-                        <span className="section-label w-14">{t(key)}</span>
-                        <span className="text-xs text-muted-foreground">{value}</span>
-                      </div>
-                    </div>
-                  )}
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-
-          {/* CTAs */}
-          <FadeIn delay={0.3}>
-            <div className="flex flex-col gap-3 sm:items-end">
-              <a
-                href={`mailto:${siteConfig.contact.email}`}
-                className="flex items-center gap-2 text-xs tracking-[0.12em] uppercase border border-white/15 px-6 py-3 text-foreground hover:bg-white/5 transition-colors duration-300"
-              >
-                {t("cta")}
-                <ArrowUpRight className="size-3" />
-              </a>
-              <ResumeDownloadButton
-                label={t("downloadResume")}
-                className="flex items-center gap-2 text-xs tracking-[0.12em] uppercase text-muted-foreground hover:text-foreground transition-colors duration-300"
-              />
-            </div>
-          </FadeIn>
         </div>
-      </div>
+
+        <dl className="border-b border-white/10">
+          {contactItems.map(({ key, icon: Icon, href, value }) => (
+            <div key={key} className="border-t border-white/10 py-3 sm:flex sm:min-h-14 sm:items-center sm:gap-4 sm:py-0">
+              <dt className="flex w-28 shrink-0 items-center gap-2.5 text-sm text-muted-foreground">
+                <Icon className="size-4" aria-hidden />
+                {t(key)}
+              </dt>
+              <dd className="min-w-0 text-[0.9375rem] [overflow-wrap:anywhere]">
+                {href ? (
+                  <a
+                    href={href}
+                    target={key === "github" ? "_blank" : undefined}
+                    rel={key === "github" ? "noopener noreferrer" : undefined}
+                    className="block py-2.5 underline sm:py-3 decoration-white/25 underline-offset-4 transition-colors hover:text-accent-text hover:decoration-current"
+                  >
+                    {value}
+                  </a>
+                ) : (
+                  <span className="block py-2.5 sm:py-3">{t("locationValue")}</span>
+                )}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </FadeIn>
     </section>
   );
 }

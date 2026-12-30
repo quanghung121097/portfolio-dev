@@ -10,7 +10,7 @@ const buttonVariants = cva(
       variant: {
         /* Primary CTA — 10 % accent rule: only for the most important action */
         default:
-          "bg-accent text-white hover:bg-accent/85 active:scale-[0.98] shadow-[0_0_24px_rgba(255,69,0,0.20)] hover:shadow-[0_0_32px_rgba(255,69,0,0.30)]",
+          "bg-accent text-background hover:bg-accent/85 active:scale-[0.98] shadow-[0_0_24px_rgba(255,69,0,0.20)] hover:shadow-[0_0_32px_rgba(255,69,0,0.30)]",
         /* Secondary — 30 % surface tone, no accent fill */
         outline:
           "border border-white/10 bg-card text-foreground hover:bg-white/5 hover:border-white/20",

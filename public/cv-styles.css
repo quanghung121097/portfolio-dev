@@ -11,11 +11,12 @@
   --paper-rail: #F4F2EE;
   --ink:        #141414;
   --ink-soft:   #2A2A2A;
-  --muted:      #6E6E6E;
-  --faint:      #9A9A9A;
+  --muted:      #5C5C5C;
+  --faint:      #6F6F6F;
   --rule:       #E3DFD8;
   --rule-dark:  #C8C2B8;
   --accent:     #FF4500;
+  --accent-text: #C93600;  /* accent for small text on paper */
   --accent-dim: rgba(255, 69, 0, 0.12);
   --sans:       'DM Sans', system-ui, sans-serif;
   --serif:      'Newsreader', Georgia, 'Times New Roman', serif;
@@ -99,15 +100,16 @@
   .ai-block .buls li { font-size: 7.8pt !important; }
 
   .proj-entry {
-    padding: 6px 0 !important;
+    padding: 4.5px 0 !important;
     break-inside: auto;
     page-break-inside: auto;
   }
   .proj-name { font-size: 8.5pt !important; }
   .proj-meta { font-size: 6.8pt !important; white-space: normal !important; }
   .proj-stack { margin-bottom: 2px !important; font-size: 6.8pt !important; }
-  .proj-desc { font-size: 7.8pt !important; line-height: 1.36 !important; }
-  .proj-roles li { font-size: 6.8pt !important; line-height: 1.35 !important; padding: 0.5px 0 0.5px 11px !important; }
+  .proj-desc { font-size: 7.6pt !important; line-height: 1.32 !important; }
+  .proj-roles { margin-top: 3px !important; }
+  .proj-roles li { font-size: 6.8pt !important; line-height: 1.32 !important; padding: 0.5px 0 0.5px 11px !important; }
   .proj-link { margin-top: 2px !important; font-size: 6.8pt !important; }
 
   .skill-line { font-size: 7.2pt !important; line-height: 1.35 !important; }
@@ -115,6 +117,13 @@
   .rail-title { margin-bottom: 4px !important; padding-bottom: 4px !important; }
   .edu-degree { font-size: 7.5pt !important; }
   .edu-school { font-size: 7pt !important; }
+
+  .eyebrow, .contact-label, .stat-lbl, .rail-title, .block-index { font-size: 6.6pt !important; }
+  .block-title { font-size: 7.4pt !important; }
+  .role, .exp-org, .edu-year { font-size: 7.2pt !important; }
+  .contact-row { font-size: 8pt !important; }
+  .proj-entry--lead { padding: 8px 10px !important; }
+  .lead, .proj-desc { max-width: none !important; }
 
   /* Keep headings attached to content — avoid breaks only on small headers */
   .block-head,
@@ -145,7 +154,7 @@ body {
 
 .no-print button {
   font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: 0.762rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   background: var(--ink);
@@ -220,7 +229,7 @@ body {
 
 .eyebrow {
   font-family: var(--mono);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--faint);
@@ -244,7 +253,7 @@ body {
 
 .role {
   font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: 0.762rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted);
@@ -269,13 +278,13 @@ body {
   align-items: baseline;
   justify-content: flex-end;
   gap: 10px;
-  font-size: 0.78rem;
+  font-size: 0.874rem;
   color: var(--ink-soft);
 }
 
 .contact-label {
   font-family: var(--mono);
-  font-size: 0.55rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--faint);
@@ -302,7 +311,7 @@ body {
 
 .stat-lbl {
   font-family: var(--mono);
-  font-size: 0.55rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--faint);
@@ -334,7 +343,7 @@ body {
 
 .rail-title {
   font-family: var(--mono);
-  font-size: 0.55rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--faint);
@@ -344,7 +353,7 @@ body {
 }
 
 .skill-line {
-  font-size: 0.72rem;
+  font-size: 0.806rem;
   color: var(--ink-soft);
   line-height: 1.7;
 }
@@ -354,7 +363,7 @@ body {
 }
 
 .edu-degree {
-  font-size: 0.78rem;
+  font-size: 0.874rem;
   font-weight: 600;
   color: var(--ink);
   margin-bottom: 4px;
@@ -362,7 +371,7 @@ body {
 }
 
 .edu-school {
-  font-size: 0.72rem;
+  font-size: 0.806rem;
   color: var(--muted);
   line-height: 1.55;
 }
@@ -371,9 +380,9 @@ body {
   display: inline-block;
   margin-top: 8px;
   font-family: var(--mono);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 /* ─── Main content ─────────────────────────────── */
@@ -401,15 +410,15 @@ body {
 
 .block-index {
   font-family: var(--mono);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
-  color: var(--accent);
+  color: var(--accent-text);
   flex-shrink: 0;
 }
 
 .block-title {
   font-family: var(--mono);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--ink);
@@ -420,7 +429,7 @@ body {
 
 .lead {
   font-family: var(--serif);
-  font-size: 0.95rem;
+  font-size: 1.064rem;
   line-height: 1.75;
   color: var(--muted);
   max-width: 62ch;
@@ -466,7 +475,7 @@ body {
 }
 
 .exp-role {
-  font-size: 0.88rem;
+  font-size: 0.986rem;
   font-weight: 600;
   color: var(--ink);
   letter-spacing: -0.01em;
@@ -474,7 +483,7 @@ body {
 
 .exp-period {
   font-family: var(--mono);
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   color: var(--faint);
   white-space: nowrap;
@@ -482,9 +491,9 @@ body {
 
 .exp-org {
   font-family: var(--mono);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   letter-spacing: 0.04em;
-  color: var(--accent);
+  color: var(--accent-text);
   margin-bottom: 10px;
 }
 
@@ -493,7 +502,7 @@ body {
 }
 
 .buls li {
-  font-size: 0.78rem;
+  font-size: 0.874rem;
   color: var(--ink-soft);
   padding: 3px 0 3px 0;
   line-height: 1.65;
@@ -513,7 +522,7 @@ body {
 }
 
 .ai-block .buls li {
-  font-size: 0.76rem;
+  font-size: 0.851rem;
 }
 
 /* Projects — indexed list, not card grid */
@@ -536,6 +545,19 @@ body {
   border-bottom: none;
   padding-bottom: 0;
 }
+
+@media screen {
+  .proj-entry--lead, .proj-entry--lead:first-child { padding: 18px 20px; }
+}
+
+.proj-entry--lead {
+  margin-bottom: 6px;
+  background: var(--paper-rail);
+  border: 1px solid var(--rule);
+  border-top: 2px solid var(--accent);
+}
+
+.proj-link + .proj-link { margin-left: 14px; }
 
 .proj-entry--featured .proj-name::after {
   content: '';
@@ -560,7 +582,7 @@ body {
 }
 
 .proj-name {
-  font-size: 0.86rem;
+  font-size: 0.963rem;
   font-weight: 600;
   color: var(--ink);
   letter-spacing: -0.01em;
@@ -568,7 +590,7 @@ body {
 
 .proj-meta {
   font-family: var(--mono);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   letter-spacing: 0.04em;
   color: var(--faint);
   white-space: nowrap;
@@ -576,14 +598,14 @@ body {
 
 .proj-stack {
   font-family: var(--mono);
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   color: var(--muted);
   margin-bottom: 6px;
   letter-spacing: 0.02em;
 }
 
 .proj-desc {
-  font-size: 0.76rem;
+  font-size: 0.851rem;
   color: var(--ink-soft);
   line-height: 1.65;
   max-width: 68ch;
@@ -600,7 +622,7 @@ body {
 }
 
 .proj-roles li {
-  font-size: 0.73rem;
+  font-size: 0.818rem;
   color: var(--ink-soft);
   line-height: 1.6;
   padding: 1px 0 1px 13px;
@@ -612,7 +634,7 @@ body {
   position: absolute;
   left: 0;
   color: var(--accent);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   top: 3px;
 }
 
@@ -625,10 +647,10 @@ body {
   display: inline-block;
   margin-top: 6px;
   font-family: var(--mono);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-text);
   text-decoration: none;
   border-bottom: 1px solid transparent;
   transition: border-color 0.2s ease;
@@ -691,8 +713,21 @@ body {
   .proj-desc { max-width: none; }
 }
 
+/* Tablet: narrower rail so the main column keeps a readable width */
+@media screen and (min-width: 721px) and (max-width: 860px) {
+  .layout { grid-template-columns: 190px 1fr; }
+  .rail { padding: 28px 18px; }
+  .content { padding: 28px 28px 36px; }
+}
+
+@media screen and (max-width: 720px) {
+  .proj-link { padding: 8px 0; }
+  .proj-entry--lead, .proj-entry--lead:first-child { padding: 16px; }
+}
+
 @media screen and (max-width: 480px) {
   .masthead__identity { flex-direction: row; gap: 16px; }
-  .avatar { width: 120px; height: 154px; }
-  .name { font-size: 1.75rem; }
+  .avatar { width: 92px; height: 118px; }
+  .masthead__identity { min-width: 0; }
+  .name { font-size: 1.6rem; }
 }

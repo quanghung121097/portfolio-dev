@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "Nguyễn Văn Quang Hưng",
   url: "https://nguyenvanquanghung.dev",
-  ogImage: "/og-image.svg",
+  ogImage: "/og-image.png",
   role: "Full Stack Developer",
   contact: {
     email: "quanghung121097@gmail.com",

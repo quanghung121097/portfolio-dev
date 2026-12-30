@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Quang Hưng — Lập Trình Viên Full Stack",
-    "description": "Lập trình viên Full Stack với hơn 6 năm kinh nghiệm thực chiến, đã triển khai 10 hệ thống production trong thương mại điện tử, SaaS, tổng đài doanh nghiệp, quảng cáo, edtech và lifestyle.",
+    "description": "Lập trình viên Full Stack với hơn 6 năm kinh nghiệm thực chiến, đã triển khai 11 hệ thống production trong logistics, thương mại điện tử, SaaS, tổng đài doanh nghiệp, quảng cáo, edtech và lifestyle.",
     "keywords": "Full Stack Developer, Laravel, React, Vue, Node.js, AdonisJS, Thương mại điện tử, AI Engineering, OpenAI, Việt Nam, Hà Nội"
   },
   "nav": {
@@ -10,51 +10,77 @@
     "projects": "Dự án",
     "experience": "Kinh nghiệm",
     "contact": "Liên hệ",
-    "viewProjects": "Xem dự án"
+    "viewProjects": "Xem dự án",
+    "menuOpen": "Mở menu",
+    "menuClose": "Đóng menu",
+    "skip": "Đến nội dung chính"
   },
   "hero": {
-    "greeting": "Lập Trình Viên Full Stack",
-    "headline": "Xây Dựng Ứng Dụng Web Hiệu Năng Cao & Khả Năng Mở Rộng",
+    "greeting": "Lập trình viên Full Stack",
     "headlineLines": [
-      { "text": "Xây Dựng Ứng Dụng Web", "emphasis": false },
-      { "text": "Hiệu Năng Cao", "emphasis": false },
-      { "text": "&", "emphasis": false },
-      { "text": "Mở Rộng Linh Hoạt", "emphasis": true }
+      {
+        "text": "Xây dựng ứng dụng web",
+        "emphasis": false
+      },
+      {
+        "text": "hiệu năng cao,",
+        "emphasis": false
+      },
+      {
+        "text": "mở rộng linh hoạt",
+        "emphasis": true
+      }
     ],
-    "subheadline": "Lập trình viên Full Stack với hơn 6 năm kinh nghiệm thực chiến, đã triển khai 10 hệ thống production — thương mại điện tử, SaaS, tổng đài doanh nghiệp, quảng cáo, edtech và lifestyle.",
+    "subheadline": "Lập trình viên Full Stack với hơn 6 năm kinh nghiệm thực chiến, đã triển khai 11 hệ thống production — logistics, thương mại điện tử, SaaS, tổng đài doanh nghiệp, quảng cáo, edtech và lifestyle.",
     "metrics": {
-      "experience": { "value": "6+", "label": "Năm Kinh Nghiệm" },
-      "projects": { "value": "10", "label": "Dự Án Hoàn Thành" },
-      "companies": { "value": "4+", "label": "Công Ty" }
+      "experience": {
+        "value": "6+",
+        "label": "Năm kinh nghiệm"
+      },
+      "projects": {
+        "value": "11",
+        "label": "Dự án hoàn thành"
+      },
+      "companies": {
+        "value": "4+",
+        "label": "Công ty"
+      }
     },
     "cta": {
-      "viewProjects": "Xem Dự Án",
+      "viewProjects": "Xem dự án",
       "downloadResume": "Tải CV"
     }
   },
   "companies": {
-    "headline": "Đồng Hành Cùng Các Công Ty Hàng Đầu Tại Việt Nam Và Nhật Bản",
+    "headline": "Đã làm việc cùng",
     "subtitle": "Mang đến giải pháp cấp production cho các đơn vị dẫn đầu ngành trong cả môi trường sản phẩm nội bộ lẫn outsourcing",
     "items": {
-      "coolmate": { "name": "Coolmate", "domain": "Thương mại điện tử thời trang" },
-      "cowell": { "name": "CO-WELL Asia", "domain": "Outsourcing Nhật Bản" },
-      "vccorp": { "name": "VCCorp", "domain": "Công nghệ truyền thông" }
+      "coolmate": {
+        "name": "Coolmate",
+        "domain": "Thương mại điện tử thời trang"
+      },
+      "cowell": {
+        "name": "CO-WELL Asia",
+        "domain": "Outsourcing Nhật Bản"
+      },
+      "vccorp": {
+        "name": "VCCorp",
+        "domain": "Công nghệ truyền thông"
+      }
     }
   },
   "about": {
-    "headline": "Từ Nền Tảng Bảo Mật Đến Kỹ Thuật Sản Phẩm",
+    "headline": "Từ nền tảng bảo mật đến kỹ thuật sản phẩm",
     "subtitle": "Kỹ sư An toàn Thông tin trở thành Lập trình viên Full Stack — triển khai sản phẩm thực tế đa lĩnh vực từ năm 2019.",
-    "sectionLabel": "Giới thiệu",
-    "bio": "Kỹ sư An toàn Thông tin trở thành Lập trình viên Full Stack — triển khai sản phẩm thực tế đa lĩnh vực từ năm 2019.",
     "stat1Label": "Kinh nghiệm",
     "stat1Value": "6+ năm",
     "stat2Label": "Dự án",
-    "stat2Value": "10 dự án",
+    "stat2Value": "11 dự án",
     "stat3Label": "Công ty",
     "stat3Value": "4+ tổ chức",
     "timeline": {
       "step1": {
-        "title": "Kỹ Sư An Toàn Thông Tin",
+        "title": "Kỹ sư An toàn thông tin",
         "description": "Tốt nghiệp Kỹ sư An toàn Thông tin tại Học viện Kỹ thuật Mật mã (KMA), Việt Nam, xây dựng nền tảng vững chắc về hệ thống bảo mật."
       },
       "step2": {
@@ -71,54 +97,126 @@
       },
       "step5": {
         "title": "Remote / Freelance Developer",
-        "description": "Chuyển sang làm việc freelance remote cho CIT Group (Việt Nam) và JAVIS Co., Ltd. (Nhật Bản) — triển khai Vanda, Heva, Vương Kim Bảo và Jindo App."
+        "description": "Chuyển sang làm việc freelance remote cho CIT Group (Việt Nam) và JAVIS Co., Ltd. (Nhật Bản) — triển khai Vanda, Heva, Vương Kim Bảo, Jindo App và gần đây nhất là XPCS."
       }
     },
     "values": {
       "productMindset": {
-        "title": "Tư Duy Sản Phẩm",
+        "title": "Tư duy sản phẩm",
         "description": "Có khả năng bàn giao trong cả môi trường sản phẩm nội bộ lẫn outsourcing — mọi tính năng đều gắn với kết quả kinh doanh đo lường được."
       },
       "problemSolving": {
-        "title": "Giải Quyết Vấn Đề",
+        "title": "Giải quyết vấn đề",
         "description": "Chẩn đoán lỗi phức tạp, refactor code legacy và tối ưu thời gian phản hồi API để đảm bảo khả năng bảo trì lâu dài."
       },
       "shipping": {
-        "title": "Bàn Giao Sản Phẩm Thực Tế",
-        "description": "10 hệ thống production — trải rộng thương mại điện tử, edtech, lifestyle, tổng đài doanh nghiệp và nền tảng ứng dụng AI."
+        "title": "Bàn giao sản phẩm thực tế",
+        "description": "11 hệ thống production — trải rộng thương mại điện tử, edtech, lifestyle, tổng đài doanh nghiệp và nền tảng ứng dụng AI."
       },
       "learning": {
-        "title": "Học Hỏi Liên Tục",
+        "title": "Học hỏi liên tục",
         "description": "Tiên phong áp dụng quy trình phát triển hỗ trợ AI với OpenAI API, Claude Code, Cursor IDE và GitHub Copilot."
       }
     }
   },
   "techStack": {
-    "headline": "Công Nghệ Sử Dụng",
+    "headline": "Công nghệ sử dụng",
     "subtitle": "Bộ công cụ đã được kiểm chứng qua thực tế production — backend, frontend, cơ sở dữ liệu, DevOps và AI",
     "categories": {
       "backend": "Backend",
       "frontend": "Frontend",
-      "databases": "Cơ Sở Dữ Liệu",
+      "databases": "Cơ sở dữ liệu",
       "devops": "DevOps & Cloud",
-      "ai": "AI & Công Cụ Dev",
-      "apis": "API Bên Thứ Ba"
+      "ai": "AI & công cụ dev",
+      "apis": "API bên thứ ba"
     },
     "skills": {
-      "backend": ["PHP", "Laravel", "CakePHP", "Node.js", "AdonisJS v6"],
-      "frontend": ["VueJS", "ReactJS", "jQuery", "HTML/CSS", "Tailwind CSS", "Bootstrap"],
-      "databases": ["MySQL", "PostgreSQL", "MongoDB"],
-      "devops": ["Git", "GitHub CI/CD", "Docker", "Linux/Ubuntu", "AWS S3", "AWS SES", "Firebase"],
-      "ai": ["OpenAI API", "Claude Code", "GitHub Copilot", "Cursor IDE", "Prompt Engineering"],
-      "apis": ["Stripe", "9Pay", "ACB API", "PortOne", "GiaoHangNhanh", "Vietmap", "FB Marketing", "Google Ads", "Shopee API", "Socket.IO", "Momo"]
+      "backend": [
+        "PHP",
+        "Laravel",
+        "CakePHP",
+        "Node.js",
+        "AdonisJS v6"
+      ],
+      "frontend": [
+        "VueJS",
+        "ReactJS",
+        "TypeScript",
+        "Flutter",
+        "jQuery",
+        "HTML/CSS",
+        "Tailwind CSS",
+        "Bootstrap"
+      ],
+      "databases": [
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB"
+      ],
+      "devops": [
+        "Git",
+        "GitHub CI/CD",
+        "Docker",
+        "Linux/Ubuntu",
+        "AWS S3",
+        "AWS SES",
+        "Firebase"
+      ],
+      "ai": [
+        "OpenAI API",
+        "Claude Code",
+        "GitHub Copilot",
+        "Cursor IDE",
+        "Prompt Engineering"
+      ],
+      "apis": [
+        "Stripe",
+        "9Pay",
+        "ACB API",
+        "PortOne",
+        "GiaoHangNhanh",
+        "Vietmap",
+        "FB Marketing",
+        "Google Ads",
+        "Shopee API",
+        "Socket.IO",
+        "MoMo",
+        "MISA AMIS",
+        "Zalo ZNS"
+      ]
     }
   },
   "projects": {
-    "headline": "Dự Án Nổi Bật",
-    "subtitle": "10 hệ thống production được xây dựng phục vụ người dùng thật và tạo tác động kinh doanh thực tế",
-    "viewAll": "Xem Tất Cả 10 Dự Án",
-    "viewDetails": "Xem Chi Tiết",
+    "headline": "Dự án nổi bật",
+    "subtitle": "11 hệ thống production được xây dựng phục vụ người dùng thật và tạo tác động kinh doanh thực tế",
+    "viewAll": "Xem tất cả 11 dự án",
     "items": {
+      "xpcs": {
+        "name": "XPCS",
+        "period": "Th8 2026 – Hiện tại",
+        "role": "Lập trình viên Full Stack",
+        "description": "Nền tảng số cho vận tải container đa phương thức tại Việt Nam. Chủ hàng, forwarder, nhà vận tải và tài xế dùng chung một hệ thống để yêu cầu báo giá, theo dõi lô hàng theo từng mốc và đối soát công nợ. Có mặt trên App Store và Google Play.",
+        "highlights": [
+          "Kết nối công nợ với kế toán MISA AMIS: đồng bộ chứng từ, xử lý callback và hóa đơn VAT đầu ra",
+          "Xây dựng luồng hoa hồng affiliate, từ phiếu hoa hồng, khấu trừ thuế đến đề nghị chi",
+          "Phát triển hộp thư chung trên CMS và chat đơn hàng thời gian thực qua Socket.IO",
+          "Phân quyền từng thành viên công ty, đồng bộ giữa API Laravel và app Flutter",
+          "Dựng web giám sát vận hành, hiển thị xe đang chạy trên bản đồ",
+          "Chặn dò mã OTP ở API app và loại bỏ truy vấn N+1 ở màn đơn hàng, công nợ"
+        ],
+        "tech": [
+          "Laravel",
+          "MySQL",
+          "Socket.IO",
+          "Flutter",
+          "React",
+          "TypeScript",
+          "MapLibre GL",
+          "Firebase",
+          "MISA AMIS",
+          "Docker"
+        ]
+      },
       "vanecom": {
         "name": "Vanda (Vanecom)",
         "context": "Remote / Freelance",
@@ -130,7 +228,15 @@
           "Theo dõi giao hàng realtime qua GiaoHangNhanh",
           "Firebase thông báo và chat trực tiếp"
         ],
-        "tech": ["Laravel", "jQuery", "OpenAI API", "Firebase", "9Pay", "ACB API", "GiaoHangNhanh"]
+        "tech": [
+          "Laravel",
+          "jQuery",
+          "OpenAI API",
+          "Firebase",
+          "9Pay",
+          "ACB API",
+          "GiaoHangNhanh"
+        ]
       },
       "heva": {
         "name": "Heva",
@@ -143,7 +249,15 @@
           "Chat thời gian thực qua Socket.IO",
           "Đa cổng thanh toán: MoMo, ZaloPay, VNPay"
         ],
-        "tech": ["Laravel", "AdonisJS v6", "Socket.IO", "Firebase", "MoMo", "ZaloPay", "VNPay"]
+        "tech": [
+          "Laravel",
+          "AdonisJS v6",
+          "Socket.IO",
+          "Firebase",
+          "MoMo",
+          "ZaloPay",
+          "VNPay"
+        ]
       },
       "vuongkimbao": {
         "name": "Vương Kim Bảo",
@@ -157,7 +271,10 @@
           "Gợi ý vật phẩm phong thủy theo ngũ hành",
           "Backend Laravel phục vụ ứng dụng di động"
         ],
-        "tech": ["Laravel", "MySQL"]
+        "tech": [
+          "Laravel",
+          "MySQL"
+        ]
       },
       "coolmate": {
         "name": "Coolmate.me",
@@ -169,7 +286,14 @@
           "Đồng bộ sản phẩm đa kênh với Shopee",
           "Thanh toán đa phương thức qua PortOne"
         ],
-        "tech": ["Laravel", "ReactJS", "VueJS", "HTML/CSS/JS", "PortOne", "Shopee API"]
+        "tech": [
+          "Laravel",
+          "ReactJS",
+          "VueJS",
+          "HTML/CSS/JS",
+          "PortOne",
+          "Shopee API"
+        ]
       },
       "jindo": {
         "name": "Jindo App",
@@ -182,7 +306,12 @@
           "Firebase — xác thực, thông báo & phân tích",
           "Đăng ký & mua in-app qua 9Pay"
         ],
-        "tech": ["Laravel", "jQuery", "Firebase", "9Pay"]
+        "tech": [
+          "Laravel",
+          "jQuery",
+          "Firebase",
+          "9Pay"
+        ]
       },
       "adstart": {
         "name": "Ad-Start",
@@ -194,7 +323,14 @@
           "Tự động hóa tạo chiến dịch và báo cáo",
           "Quản lý đối tượng và ngân sách quảng cáo"
         ],
-        "tech": ["Laravel", "VueJS", "MySQL", "AWS S3", "Facebook Marketing API", "Google Ads API"]
+        "tech": [
+          "Laravel",
+          "VueJS",
+          "MySQL",
+          "AWS S3",
+          "Facebook Marketing API",
+          "Google Ads API"
+        ]
       },
       "onsight": {
         "name": "Onsight-php",
@@ -206,7 +342,11 @@
           "Cập nhật sự kiện thời gian thực & push notification",
           "Kiến trúc dữ liệu trên PostgreSQL"
         ],
-        "tech": ["Laravel", "ReactJS", "PostgreSQL"]
+        "tech": [
+          "Laravel",
+          "ReactJS",
+          "PostgreSQL"
+        ]
       },
       "tobilaphone": {
         "name": "TobilaPhone Biz",
@@ -218,7 +358,12 @@
           "Giám sát lưu lượng cuộc gọi thời gian thực",
           "Cấu hình quy tắc cuộc gọi tập trung"
         ],
-        "tech": ["CakePHP", "Laravel", "HTML/CSS/JS", "MySQL"]
+        "tech": [
+          "CakePHP",
+          "Laravel",
+          "HTML/CSS/JS",
+          "MySQL"
+        ]
       },
       "bizfly": {
         "name": "Bizfly Email",
@@ -230,7 +375,11 @@
           "Cá nhân hóa nội dung động",
           "MongoDB tối ưu cho log email khối lượng lớn"
         ],
-        "tech": ["Laravel", "jQuery", "MongoDB"]
+        "tech": [
+          "Laravel",
+          "jQuery",
+          "MongoDB"
+        ]
       },
       "remoteoffer": {
         "name": "Remote-Offer",
@@ -242,16 +391,43 @@
           "Thanh toán qua Stripe cho gói trả phí & đăng ký",
           "Luồng tìm kiếm và ứng tuyển tinh gọn"
         ],
-        "tech": ["Laravel", "jQuery", "MySQL", "Stripe"]
+        "tech": [
+          "Laravel",
+          "jQuery",
+          "MySQL",
+          "Stripe"
+        ]
       }
-    }
+    },
+    "spotlight": {
+      "label": "Dự án tiêu biểu",
+      "contributions": "Phần tôi thực hiện",
+      "surfaces": "Phục vụ",
+      "core": "Lõi dùng chung",
+      "integrations": "Kết nối với",
+      "surfaceItems": [
+        "App khách hàng, nhà vận tải, tài xế",
+        "CMS vận hành",
+        "Bản đồ giám sát xe",
+        "Cổng affiliate"
+      ],
+      "coreItem": "API Laravel và Socket.IO",
+      "integrationItems": [
+        "MISA AMIS",
+        "Firebase",
+        "Zalo ZNS"
+      ],
+      "appStore": "App Store",
+      "googlePlay": "Google Play"
+    },
+    "visit": "Mở {name}"
   },
   "projectsPage": {
-    "title": "Tất Cả Dự Án",
-    "description": "10 hệ thống production trải rộng nhiều lĩnh vực — thương mại điện tử, SaaS, quảng cáo, tổng đài doanh nghiệp, học ngôn ngữ, phong thủy và ứng dụng AI."
+    "title": "Tất cả dự án",
+    "description": "11 hệ thống production trải rộng nhiều lĩnh vực — logistics, thương mại điện tử, SaaS, quảng cáo, tổng đài doanh nghiệp, học ngôn ngữ, phong thủy và ứng dụng AI."
   },
   "experience": {
-    "headline": "Kinh Nghiệm Làm Việc",
+    "headline": "Kinh nghiệm làm việc",
     "subtitle": "Xây dựng sản phẩm tại Việt Nam và Nhật Bản — trong cả môi trường sản phẩm nội bộ lẫn outsourcing",
     "labels": {
       "responsibilities": "Trách nhiệm",
@@ -260,9 +436,10 @@
     "items": {
       "freelance": {
         "company": "Việt Nam (CIT Group) và Nhật Bản (JAVIS Co., Ltd.)",
-        "role": "Lập Trình Viên Full Stack — Remote / Freelancer",
+        "role": "Lập trình viên Full Stack — Remote / Freelancer",
         "period": "Th11 2024 — Hiện tại",
         "responsibilities": [
+          "Phát triển XPCS — nền tảng vận tải container cho chủ hàng, nhà vận tải và tài xế, trên cả backend Laravel, app Flutter và web React",
           "Xây dựng Vanda — nền tảng thương mại điện tử tích hợp OpenAI API cho gợi ý sản phẩm và hỗ trợ khách hàng tự động",
           "Phát triển Heva — ứng dụng đặt dịch vụ tại nhà (cắt tóc, làm đẹp, chăm sóc mẹ & bé) với chat Socket.IO và đa cổng thanh toán, đã phát hành trên App Store",
           "Xây dựng backend Vương Kim Bảo phục vụ ứng dụng di động — tra cứu phong thủy, luận giải ngày sinh và gợi ý vật phẩm theo ngũ hành, đã có mặt trên App Store",
@@ -271,18 +448,29 @@
           "Sử dụng Claude Code, Cursor IDE và GitHub Copilot để tăng tốc phát triển trên toàn bộ dự án đang hoạt động"
         ],
         "achievements": [
+          "Kết nối công nợ XPCS với kế toán MISA AMIS và bàn giao luồng hoa hồng affiliate",
           "Bàn giao Vanda với gợi ý sản phẩm bằng AI, chat Firebase và theo dõi giao hàng qua GiaoHangNhanh",
           "Bàn giao Heva với API AdonisJS hiệu năng cao và giao tiếp thời gian thực giữa khách hàng và chuyên viên",
           "Bàn giao Vương Kim Bảo với API Laravel phục vụ tra cứu vận mệnh và gợi ý vật phẩm phong thủy",
           "Bàn giao Jindo App với theo dõi tiến độ, push notification và luồng thanh toán in-app qua 9Pay",
           "Cải thiện đáng kể thời gian phản hồi API và độ ổn định hệ thống cho JAVIS Co., Ltd."
         ],
-        "technologies": ["Laravel", "AdonisJS v6", "OpenAI API", "Socket.IO", "Firebase", "MySQL", "Docker"],
+        "technologies": [
+          "Laravel",
+          "AdonisJS v6",
+          "Flutter",
+          "React",
+          "OpenAI API",
+          "Socket.IO",
+          "Firebase",
+          "MySQL",
+          "Docker"
+        ],
         "impact": "Bàn giao các sản phẩm AI, edtech, lifestyle và mobile thời gian thực cho CIT Group, đồng thời duy trì hệ thống Laravel doanh nghiệp cho JAVIS Co., Ltd."
       },
       "coolmate": {
         "company": "Coolmate",
-        "role": "Lập Trình Viên Full Stack",
+        "role": "Lập trình viên Full Stack",
         "period": "Th11 2023 — Th11 2024",
         "responsibilities": [
           "Phát triển và duy trì Coolmate.me — nền tảng thương mại điện tử thời trang nam hàng đầu Việt Nam với khối lượng giao dịch lớn hàng ngày",
@@ -296,12 +484,19 @@
           "Tích hợp PortOne cho thanh toán đa phương thức an toàn",
           "Đảm bảo trải nghiệm người dùng ổn định trên nền tảng giao dịch khối lượng lớn"
         ],
-        "technologies": ["Laravel", "ReactJS", "VueJS", "MySQL", "Shopee API", "PortOne"],
+        "technologies": [
+          "Laravel",
+          "ReactJS",
+          "VueJS",
+          "MySQL",
+          "Shopee API",
+          "PortOne"
+        ],
         "impact": "Đóng góp vào nền tảng thương mại điện tử thời trang hàng đầu Việt Nam với khối lượng giao dịch lớn hàng ngày."
       },
       "cowell": {
         "company": "CO-WELL Asia",
-        "role": "Lập Trình Viên Full Stack",
+        "role": "Lập trình viên Full Stack",
         "period": "Th12 2021 — Th11 2023",
         "responsibilities": [
           "Tham gia nhiều dự án outsourcing cho khách hàng Nhật Bản trong lĩnh vực quảng cáo, tổng đài và quản lý sự kiện",
@@ -314,12 +509,20 @@
           "Xây dựng giải pháp tổng đài doanh nghiệp với giám sát cuộc gọi thời gian thực",
           "Bàn giao Onsight-php với lịch tương tác ReactJS và cập nhật sự kiện thời gian thực"
         ],
-        "technologies": ["Laravel", "CakePHP", "VueJS", "ReactJS", "PostgreSQL", "MySQL", "AWS S3"],
+        "technologies": [
+          "Laravel",
+          "CakePHP",
+          "VueJS",
+          "ReactJS",
+          "PostgreSQL",
+          "MySQL",
+          "AWS S3"
+        ],
         "impact": "Cung cấp giải pháp SaaS và giải pháp doanh nghiệp đáng tin cậy cho khách hàng tại thị trường Nhật Bản."
       },
       "vccorp": {
         "company": "VCCorp",
-        "role": "Lập Trình Viên Full Stack",
+        "role": "Lập trình viên Full Stack",
         "period": "Th12 2019 — Th12 2021",
         "responsibilities": [
           "Tham gia phát triển Bizfly Email — hệ thống gửi email hàng loạt cấp doanh nghiệp",
@@ -330,13 +533,17 @@
           "Xây dựng các tính năng cốt lõi cho hệ thống gửi email doanh nghiệp phục vụ chiến dịch quy mô lớn",
           "Tối ưu mô hình dữ liệu MongoDB cho log email và theo dõi hoạt động chiến dịch ở quy mô lớn"
         ],
-        "technologies": ["Laravel", "jQuery", "MongoDB"],
+        "technologies": [
+          "Laravel",
+          "jQuery",
+          "MongoDB"
+        ],
         "impact": "Xây dựng các tính năng cốt lõi cho hệ thống gửi email doanh nghiệp tại một trong những công ty công nghệ truyền thông lớn nhất Việt Nam."
       }
     }
   },
   "aiEngineering": {
-    "headline": "Kỹ Thuật Phần Mềm Được Hỗ Trợ Bởi AI",
+    "headline": "Kỹ thuật phần mềm có AI hỗ trợ",
     "subtitle": "Sử dụng AI không phải như một lối tắt, mà như đòn bẩy giúp nhân lên năng suất trong kỹ thuật phần mềm.",
     "workflowLabel": "Quy trình",
     "tools": {
@@ -362,33 +569,24 @@
       }
     },
     "workflow": {
-      "step1": "Hiểu Yêu Cầu",
-      "step2": "Thiết Kế Có Hỗ Trợ AI",
-      "step3": "Phát Triển Tăng Tốc",
-      "step4": "Review Bằng AI",
-      "step5": "Triển Khai Production"
-    }
-  },
-  "statistics": {
-    "headline": "Những Con Số Nổi Bật",
-    "subtitle": "Tác động đo lường được qua nhiều năm xây dựng sản phẩm",
-    "items": {
-      "experience": { "value": 6, "suffix": "+", "label": "Năm Kinh Nghiệm" },
-      "products": { "value": 10, "suffix": "", "label": "Dự Án Hoàn Thành" },
-      "companies": { "value": 4, "suffix": "+", "label": "Công Ty" },
-      "technologies": { "value": 20, "suffix": "+", "label": "Công Nghệ" }
+      "step1": "Hiểu yêu cầu",
+      "step2": "Thiết kế có AI hỗ trợ",
+      "step3": "Phát triển tăng tốc",
+      "step4": "Review bằng AI",
+      "step5": "Triển khai production"
     }
   },
   "contact": {
-    "headline": "Cùng Nhau Xây Dựng Điều Gì Đó Tuyệt Vời",
+    "headline": "Cùng xây dựng sản phẩm tiếp theo",
     "subtitle": "Đang mở cho các cơ hội full-time, dự án freelance và hợp tác kỹ thuật.",
     "email": "Email",
     "phone": "Điện thoại",
     "github": "GitHub",
     "location": "Địa chỉ",
-    "cta": "Liên Hệ Ngay",
+    "cta": "Gửi email",
     "ctaDescription": "Sẵn sàng bàn về dự án tiếp theo của bạn? Rất mong được lắng nghe.",
-    "downloadResume": "Tải CV"
+    "downloadResume": "Tải CV",
+    "locationValue": "Hà Nội, Việt Nam"
   },
   "footer": {
     "rights": "Bảo lưu mọi quyền.",
@@ -409,5 +607,8 @@
     "download": "Tải xuống",
     "open": "Mở",
     "close": "Đóng"
+  },
+  "notFound": {
+    "message": "Trang này không tồn tại hoặc đã được chuyển đi."
   }
 }

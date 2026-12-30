@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Hung Nguyen — Senior Full Stack Developer",
+  title: "Hung Nguyen — Full Stack Developer",
 };
 
 export default function RootLayout({
