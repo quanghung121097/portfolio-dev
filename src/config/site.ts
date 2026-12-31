@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Nguyễn Văn Quang Hưng",
-  url: "https://nguyenvanquanghung.dev",
+  url: "https://quanghung.qhstack.com",
   ogImage: "/og-image.png",
   role: "Full Stack Developer",
   contact: {
